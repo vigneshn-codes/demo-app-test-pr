@@ -1,0 +1,2 @@
+name = 'newpr'
+print(name)
